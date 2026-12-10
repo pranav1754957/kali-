@@ -1,0 +1,15 @@
+{
+  "name": "Kali Linux Web Desktop",
+  "image": "kasmweb/kali-rolling-desktop:1.15.0",
+  "runArgs": ["--shm-size=512m"],
+  "containerEnv": {
+    "VNC_PW": "kali1234"
+  },
+  "forwardPorts": [6901],
+  "portsAttributes": {
+    "6901": {
+      "label": "Kali Desktop",
+      "onAutoForward": "openBrowser"
+    }
+  }
+}
